@@ -1,0 +1,16 @@
+sensor_id,province,sensor_type,lon,lat,pm25_reading,traffic_index,temperature_c
+S001,Ha Noi,roadside,105.83,21.02,36.4,72,38
+S002,Ha Noi,park,105.86,21.05,25.8,55,26
+S003,Quang Ninh,coastal,107.08,21.0,21.9,41,31
+S004,Hai Phong,industrial,106.7,20.84,32.1,68,42
+S005,Nghe An,urban,104.91,19.22,20.4,35,29
+S006,Da Nang,roadside,108.21,16.07,22.8,60,34
+S007,Da Nang,coastal,108.25,16.05,15.9,33,27
+S008,Binh Dinh,urban,109.2,13.77,18.1,39,28
+S009,Khanh Hoa,coastal,109.2,12.24,15.6,31,25
+S010,Dak Lak,rural,108.03,12.66,17.8,22,24
+S011,Lam Dong,tourism,108.45,11.95,14.3,28,21
+S012,Ho Chi Minh City,roadside,106.68,10.78,37.2,88,45
+S013,Ho Chi Minh City,residential,106.73,10.8,27.1,71,36
+S014,Can Tho,urban,105.78,10.03,23.7,47,32
+S015,An Giang,riverside,105.17,10.52,20.5,36,30

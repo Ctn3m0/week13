@@ -1,0 +1,425 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "province_id": "HN",
+        "province": "Ha Noi",
+        "region": "Northern Vietnam"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.57499999999999,
+              20.82
+            ],
+            [
+              106.125,
+              20.82
+            ],
+            [
+              106.125,
+              21.240000000000002
+            ],
+            [
+              105.57499999999999,
+              21.240000000000002
+            ],
+            [
+              105.57499999999999,
+              20.82
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province_id": "QN",
+        "province": "Quang Ninh",
+        "region": "Northern Vietnam"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.775,
+              20.89
+            ],
+            [
+              107.525,
+              20.89
+            ],
+            [
+              107.525,
+              21.35
+            ],
+            [
+              106.775,
+              21.35
+            ],
+            [
+              106.775,
+              20.89
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province_id": "HP",
+        "province": "Hai Phong",
+        "region": "Northern Vietnam"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.42,
+              20.689999999999998
+            ],
+            [
+              106.94000000000001,
+              20.689999999999998
+            ],
+            [
+              106.94000000000001,
+              21.03
+            ],
+            [
+              106.42,
+              21.03
+            ],
+            [
+              106.42,
+              20.689999999999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province_id": "NA",
+        "province": "Nghe An",
+        "region": "North Central Coast"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              104.58000000000001,
+              18.97
+            ],
+            [
+              105.28,
+              18.97
+            ],
+            [
+              105.28,
+              19.490000000000002
+            ],
+            [
+              104.58000000000001,
+              19.490000000000002
+            ],
+            [
+              104.58000000000001,
+              18.97
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province_id": "DN",
+        "province": "Da Nang",
+        "region": "Central Coast"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.02,
+              15.9
+            ],
+            [
+              108.42,
+              15.9
+            ],
+            [
+              108.42,
+              16.2
+            ],
+            [
+              108.02,
+              16.2
+            ],
+            [
+              108.02,
+              15.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province_id": "BD",
+        "province": "Binh Dinh",
+        "region": "Central Coast"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.945,
+              13.569999999999999
+            ],
+            [
+              109.495,
+              13.569999999999999
+            ],
+            [
+              109.495,
+              13.99
+            ],
+            [
+              108.945,
+              13.99
+            ],
+            [
+              108.945,
+              13.569999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province_id": "KH",
+        "province": "Khanh Hoa",
+        "region": "Central Coast"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.95,
+              12.06
+            ],
+            [
+              109.42999999999999,
+              12.06
+            ],
+            [
+              109.42999999999999,
+              12.44
+            ],
+            [
+              108.95,
+              12.44
+            ],
+            [
+              108.95,
+              12.06
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province_id": "DL",
+        "province": "Dak Lak",
+        "region": "Central Highlands"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.715,
+              12.42
+            ],
+            [
+              108.36500000000001,
+              12.42
+            ],
+            [
+              108.36500000000001,
+              12.92
+            ],
+            [
+              107.715,
+              12.92
+            ],
+            [
+              107.715,
+              12.42
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province_id": "LD",
+        "province": "Lam Dong",
+        "region": "Central Highlands"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.16499999999999,
+              11.729999999999999
+            ],
+            [
+              108.715,
+              11.729999999999999
+            ],
+            [
+              108.715,
+              12.15
+            ],
+            [
+              108.16499999999999,
+              12.15
+            ],
+            [
+              108.16499999999999,
+              11.729999999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province_id": "HCM",
+        "province": "Ho Chi Minh City",
+        "region": "Southern Vietnam"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.42,
+              10.59
+            ],
+            [
+              106.98,
+              10.59
+            ],
+            [
+              106.98,
+              10.969999999999999
+            ],
+            [
+              106.42,
+              10.969999999999999
+            ],
+            [
+              106.42,
+              10.59
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province_id": "CT",
+        "province": "Can Tho",
+        "region": "Mekong Delta"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.52,
+              9.87
+            ],
+            [
+              106.04,
+              9.87
+            ],
+            [
+              106.04,
+              10.209999999999999
+            ],
+            [
+              105.52,
+              10.209999999999999
+            ],
+            [
+              105.52,
+              9.87
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "province_id": "AG",
+        "province": "An Giang",
+        "region": "Mekong Delta"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              104.88,
+              10.34
+            ],
+            [
+              105.44,
+              10.34
+            ],
+            [
+              105.44,
+              10.7
+            ],
+            [
+              104.88,
+              10.7
+            ],
+            [
+              104.88,
+              10.34
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

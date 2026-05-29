@@ -1,0 +1,13 @@
+origin_province,destination_province,flow_type,origin_lon,origin_lat,dest_lon,dest_lat,daily_trips
+Ha Noi,Quang Ninh,tourism,105.85,21.03,107.15,21.12,18500
+Ha Noi,Hai Phong,logistics,105.85,21.03,106.68,20.86,24500
+Ha Noi,Da Nang,air,105.85,21.03,108.22,16.05,16800
+Da Nang,Khanh Hoa,tourism,108.22,16.05,109.19,12.25,9600
+Da Nang,Binh Dinh,road,108.22,16.05,109.22,13.78,8200
+Da Nang,Lam Dong,tourism,108.22,16.05,108.44,11.94,7200
+Ho Chi Minh City,Can Tho,commuter,106.7,10.78,105.78,10.04,22100
+Ho Chi Minh City,Lam Dong,tourism,106.7,10.78,108.44,11.94,17600
+Ho Chi Minh City,Khanh Hoa,air,106.7,10.78,109.19,12.25,15100
+Can Tho,An Giang,river/road,105.78,10.04,105.16,10.52,8700
+Dak Lak,Lam Dong,road,108.04,12.67,108.44,11.94,6400
+Nghe An,Ha Noi,road,104.93,19.23,105.85,21.03,7600

@@ -1,0 +1,316 @@
+date,sensor_id,province,sensor_type,pm25_reading,traffic_index,temperature_c
+2026-04-01,S001,Ha Noi,roadside,42.4,79.7,38.2
+2026-04-02,S001,Ha Noi,roadside,40.4,83.1,37.1
+2026-04-03,S001,Ha Noi,roadside,42.4,81.5,38.0
+2026-04-04,S001,Ha Noi,roadside,40.5,70.6,39.3
+2026-04-05,S001,Ha Noi,roadside,37.9,68.6,40.2
+2026-04-06,S001,Ha Noi,roadside,40.5,81.5,38.6
+2026-04-07,S001,Ha Noi,roadside,38.5,80.6,39.9
+2026-04-08,S001,Ha Noi,roadside,38.7,78.1,39.9
+2026-04-09,S001,Ha Noi,roadside,36.3,71.1,38.1
+2026-04-10,S001,Ha Noi,roadside,34.8,70.0,38.8
+2026-04-11,S001,Ha Noi,roadside,30.8,64.1,39.4
+2026-04-12,S001,Ha Noi,roadside,30.8,63.3,39.0
+2026-04-13,S001,Ha Noi,roadside,35.0,72.2,38.7
+2026-04-14,S001,Ha Noi,roadside,35.9,73.1,38.3
+2026-04-15,S001,Ha Noi,roadside,38.8,75.8,37.8
+2026-04-16,S001,Ha Noi,roadside,37.7,76.2,39.5
+2026-04-17,S001,Ha Noi,roadside,35.9,78.9,37.6
+2026-04-18,S001,Ha Noi,roadside,36.6,67.3,38.8
+2026-04-19,S001,Ha Noi,roadside,37.6,70.6,37.0
+2026-04-20,S001,Ha Noi,roadside,41.2,81.3,36.6
+2026-04-21,S001,Ha Noi,roadside,43.4,82.4,36.5
+2026-04-01,S002,Ha Noi,park,32.3,65.5,26.2
+2026-04-02,S002,Ha Noi,park,29.2,65.7,25.4
+2026-04-03,S002,Ha Noi,park,29.0,62.3,27.1
+2026-04-04,S002,Ha Noi,park,25.8,48.2,28.1
+2026-04-05,S002,Ha Noi,park,25.0,49.3,27.0
+2026-04-06,S002,Ha Noi,park,26.4,57.3,26.3
+2026-04-07,S002,Ha Noi,park,24.3,57.1,27.7
+2026-04-08,S002,Ha Noi,park,27.6,54.7,25.8
+2026-04-09,S002,Ha Noi,park,25.6,55.5,27.8
+2026-04-10,S002,Ha Noi,park,25.1,54.1,26.8
+2026-04-11,S002,Ha Noi,park,22.1,48.2,26.4
+2026-04-12,S002,Ha Noi,park,22.9,45.7,26.5
+2026-04-13,S002,Ha Noi,park,27.9,56.7,25.7
+2026-04-14,S002,Ha Noi,park,28.8,60.6,26.2
+2026-04-15,S002,Ha Noi,park,29.2,60.0,25.4
+2026-04-16,S002,Ha Noi,park,34.0,62.1,26.9
+2026-04-17,S002,Ha Noi,park,30.7,66.9,26.4
+2026-04-18,S002,Ha Noi,park,27.4,53.8,24.0
+2026-04-19,S002,Ha Noi,park,28.0,52.5,23.8
+2026-04-20,S002,Ha Noi,park,33.1,67.2,24.7
+2026-04-21,S002,Ha Noi,park,30.5,62.1,24.8
+2026-04-01,S003,Quang Ninh,coastal,24.6,44.2,30.4
+2026-04-02,S003,Quang Ninh,coastal,24.4,42.6,30.5
+2026-04-03,S003,Quang Ninh,coastal,23.2,47.9,31.8
+2026-04-04,S003,Quang Ninh,coastal,17.5,37.7,31.1
+2026-04-05,S003,Quang Ninh,coastal,16.1,34.8,33.0
+2026-04-06,S003,Quang Ninh,coastal,22.0,37.2,32.9
+2026-04-07,S003,Quang Ninh,coastal,22.4,42.7,33.0
+2026-04-08,S003,Quang Ninh,coastal,23.6,43.3,31.8
+2026-04-09,S003,Quang Ninh,coastal,20.8,44.3,31.9
+2026-04-10,S003,Quang Ninh,coastal,23.2,43.2,32.6
+2026-04-11,S003,Quang Ninh,coastal,20.9,38.1,31.3
+2026-04-12,S003,Quang Ninh,coastal,22.1,39.2,30.0
+2026-04-13,S003,Quang Ninh,coastal,27.5,45.3,30.8
+2026-04-14,S003,Quang Ninh,coastal,28.6,51.5,30.9
+2026-04-15,S003,Quang Ninh,coastal,26.9,51.4,29.6
+2026-04-16,S003,Quang Ninh,coastal,28.3,50.1,31.3
+2026-04-17,S003,Quang Ninh,coastal,27.4,48.1,30.6
+2026-04-18,S003,Quang Ninh,coastal,21.7,37.0,29.2
+2026-04-19,S003,Quang Ninh,coastal,20.1,38.8,30.5
+2026-04-20,S003,Quang Ninh,coastal,25.0,44.6,29.4
+2026-04-21,S003,Quang Ninh,coastal,24.6,47.8,28.8
+2026-04-01,S004,Hai Phong,industrial,35.2,72.8,40.3
+2026-04-02,S004,Hai Phong,industrial,34.5,73.8,41.9
+2026-04-03,S004,Hai Phong,industrial,36.4,75.0,42.9
+2026-04-04,S004,Hai Phong,industrial,31.7,64.3,43.3
+2026-04-05,S004,Hai Phong,industrial,32.5,69.6,42.5
+2026-04-06,S004,Hai Phong,industrial,39.5,75.3,42.4
+2026-04-07,S004,Hai Phong,industrial,38.6,80.9,42.8
+2026-04-08,S004,Hai Phong,industrial,38.9,79.7,44.1
+2026-04-09,S004,Hai Phong,industrial,36.1,71.1,42.2
+2026-04-10,S004,Hai Phong,industrial,34.5,75.2,43.2
+2026-04-11,S004,Hai Phong,industrial,28.8,63.4,41.9
+2026-04-12,S004,Hai Phong,industrial,28.9,60.0,44.0
+2026-04-13,S004,Hai Phong,industrial,32.6,68.9,42.3
+2026-04-14,S004,Hai Phong,industrial,30.2,70.1,41.6
+2026-04-15,S004,Hai Phong,industrial,31.6,71.7,42.3
+2026-04-16,S004,Hai Phong,industrial,32.4,74.9,42.3
+2026-04-17,S004,Hai Phong,industrial,33.5,69.7,40.4
+2026-04-18,S004,Hai Phong,industrial,28.5,59.3,38.7
+2026-04-19,S004,Hai Phong,industrial,29.9,63.5,40.0
+2026-04-20,S004,Hai Phong,industrial,36.5,73.6,40.3
+2026-04-21,S004,Hai Phong,industrial,35.0,77.5,40.2
+2026-04-01,S005,Nghe An,urban,25.3,43.2,28.4
+2026-04-02,S005,Nghe An,urban,24.4,43.2,28.6
+2026-04-03,S005,Nghe An,urban,27.1,42.1,30.2
+2026-04-04,S005,Nghe An,urban,20.7,33.1,29.8
+2026-04-05,S005,Nghe An,urban,20.7,34.2,30.6
+2026-04-06,S005,Nghe An,urban,24.9,39.4,29.8
+2026-04-07,S005,Nghe An,urban,25.4,40.9,28.6
+2026-04-08,S005,Nghe An,urban,22.8,43.2,31.4
+2026-04-09,S005,Nghe An,urban,21.7,39.0,31.0
+2026-04-10,S005,Nghe An,urban,20.6,36.5,31.7
+2026-04-11,S005,Nghe An,urban,15.0,29.2,28.9
+2026-04-12,S005,Nghe An,urban,14.3,24.5,30.3
+2026-04-13,S005,Nghe An,urban,19.4,35.3,28.9
+2026-04-14,S005,Nghe An,urban,20.8,39.2,28.9
+2026-04-15,S005,Nghe An,urban,22.0,38.2,28.5
+2026-04-16,S005,Nghe An,urban,22.7,42.1,26.6
+2026-04-17,S005,Nghe An,urban,24.1,44.3,28.3
+2026-04-18,S005,Nghe An,urban,20.4,34.5,28.5
+2026-04-19,S005,Nghe An,urban,20.8,36.3,28.8
+2026-04-20,S005,Nghe An,urban,26.2,45.5,27.0
+2026-04-21,S005,Nghe An,urban,26.2,45.0,27.5
+2026-04-01,S006,Da Nang,roadside,27.8,71.9,34.3
+2026-04-02,S006,Da Nang,roadside,28.7,66.0,33.9
+2026-04-03,S006,Da Nang,roadside,26.3,67.1,36.0
+2026-04-04,S006,Da Nang,roadside,24.0,57.0,35.2
+2026-04-05,S006,Da Nang,roadside,20.0,54.1,35.9
+2026-04-06,S006,Da Nang,roadside,23.5,61.4,35.9
+2026-04-07,S006,Da Nang,roadside,23.0,63.1,35.7
+2026-04-08,S006,Da Nang,roadside,23.7,63.0,36.2
+2026-04-09,S006,Da Nang,roadside,22.3,61.3,35.8
+2026-04-10,S006,Da Nang,roadside,22.8,62.7,35.7
+2026-04-11,S006,Da Nang,roadside,20.6,52.3,35.6
+2026-04-12,S006,Da Nang,roadside,19.1,56.3,34.4
+2026-04-13,S006,Da Nang,roadside,23.4,66.9,35.3
+2026-04-14,S006,Da Nang,roadside,26.0,64.3,35.4
+2026-04-15,S006,Da Nang,roadside,27.3,66.0,33.7
+2026-04-16,S006,Da Nang,roadside,27.0,71.2,33.6
+2026-04-17,S006,Da Nang,roadside,27.3,68.0,34.3
+2026-04-18,S006,Da Nang,roadside,24.6,58.7,32.2
+2026-04-19,S006,Da Nang,roadside,23.3,60.7,32.5
+2026-04-20,S006,Da Nang,roadside,27.8,69.3,32.2
+2026-04-21,S006,Da Nang,roadside,26.6,65.6,31.8
+2026-04-01,S007,Da Nang,coastal,18.4,39.7,27.1
+2026-04-02,S007,Da Nang,coastal,17.2,40.0,26.4
+2026-04-03,S007,Da Nang,coastal,18.2,34.2,27.4
+2026-04-04,S007,Da Nang,coastal,12.4,27.6,27.2
+2026-04-05,S007,Da Nang,coastal,11.0,22.9,28.0
+2026-04-06,S007,Da Nang,coastal,16.0,33.3,29.5
+2026-04-07,S007,Da Nang,coastal,16.2,36.0,28.0
+2026-04-08,S007,Da Nang,coastal,16.0,35.8,29.2
+2026-04-09,S007,Da Nang,coastal,17.6,35.4,27.8
+2026-04-10,S007,Da Nang,coastal,16.5,41.7,29.3
+2026-04-11,S007,Da Nang,coastal,15.7,28.9,29.8
+2026-04-12,S007,Da Nang,coastal,15.7,31.0,27.5
+2026-04-13,S007,Da Nang,coastal,19.2,42.7,27.7
+2026-04-14,S007,Da Nang,coastal,21.5,39.5,25.8
+2026-04-15,S007,Da Nang,coastal,20.6,44.5,28.6
+2026-04-16,S007,Da Nang,coastal,21.1,42.1,25.5
+2026-04-17,S007,Da Nang,coastal,20.4,42.9,25.8
+2026-04-18,S007,Da Nang,coastal,16.2,34.3,26.0
+2026-04-19,S007,Da Nang,coastal,13.9,34.0,26.4
+2026-04-20,S007,Da Nang,coastal,19.2,39.6,25.5
+2026-04-21,S007,Da Nang,coastal,18.7,34.8,25.5
+2026-04-01,S008,Binh Dinh,urban,19.6,44.5,28.5
+2026-04-02,S008,Binh Dinh,urban,21.8,49.5,28.3
+2026-04-03,S008,Binh Dinh,urban,22.1,47.8,28.8
+2026-04-04,S008,Binh Dinh,urban,19.2,38.6,28.9
+2026-04-05,S008,Binh Dinh,urban,20.3,35.8,29.8
+2026-04-06,S008,Binh Dinh,urban,23.5,48.5,28.6
+2026-04-07,S008,Binh Dinh,urban,25.2,44.3,28.5
+2026-04-08,S008,Binh Dinh,urban,22.8,49.0,28.4
+2026-04-09,S008,Binh Dinh,urban,22.9,48.7,28.7
+2026-04-10,S008,Binh Dinh,urban,18.5,46.7,29.2
+2026-04-11,S008,Binh Dinh,urban,15.4,36.4,29.8
+2026-04-12,S008,Binh Dinh,urban,13.9,33.2,28.3
+2026-04-13,S008,Binh Dinh,urban,19.0,41.3,29.1
+2026-04-14,S008,Binh Dinh,urban,17.2,41.2,28.6
+2026-04-15,S008,Binh Dinh,urban,18.3,40.6,26.4
+2026-04-16,S008,Binh Dinh,urban,18.4,38.2,28.5
+2026-04-17,S008,Binh Dinh,urban,18.3,41.2,26.9
+2026-04-18,S008,Binh Dinh,urban,16.2,31.0,28.2
+2026-04-19,S008,Binh Dinh,urban,17.0,40.2,28.0
+2026-04-20,S008,Binh Dinh,urban,21.0,43.0,26.1
+2026-04-21,S008,Binh Dinh,urban,20.5,49.0,26.9
+2026-04-01,S009,Khanh Hoa,coastal,19.9,41.7,25.1
+2026-04-02,S009,Khanh Hoa,coastal,22.7,41.5,24.5
+2026-04-03,S009,Khanh Hoa,coastal,21.8,42.7,25.8
+2026-04-04,S009,Khanh Hoa,coastal,16.7,28.4,25.5
+2026-04-05,S009,Khanh Hoa,coastal,16.0,31.7,25.7
+2026-04-06,S009,Khanh Hoa,coastal,19.5,42.9,25.6
+2026-04-07,S009,Khanh Hoa,coastal,18.7,35.4,26.5
+2026-04-08,S009,Khanh Hoa,coastal,18.7,37.6,26.9
+2026-04-09,S009,Khanh Hoa,coastal,18.2,34.6,27.0
+2026-04-10,S009,Khanh Hoa,coastal,14.9,35.6,25.9
+2026-04-11,S009,Khanh Hoa,coastal,12.1,21.1,26.5
+2026-04-12,S009,Khanh Hoa,coastal,10.8,23.5,25.9
+2026-04-13,S009,Khanh Hoa,coastal,17.1,33.5,24.8
+2026-04-14,S009,Khanh Hoa,coastal,15.3,35.8,24.7
+2026-04-15,S009,Khanh Hoa,coastal,18.6,33.5,23.6
+2026-04-16,S009,Khanh Hoa,coastal,18.5,33.7,21.7
+2026-04-17,S009,Khanh Hoa,coastal,18.6,34.2,24.5
+2026-04-18,S009,Khanh Hoa,coastal,15.6,30.2,23.9
+2026-04-19,S009,Khanh Hoa,coastal,13.9,32.3,23.9
+2026-04-20,S009,Khanh Hoa,coastal,21.2,37.1,23.1
+2026-04-21,S009,Khanh Hoa,coastal,21.7,40.2,23.7
+2026-04-01,S010,Dak Lak,rural,22.4,27.9,24.2
+2026-04-02,S010,Dak Lak,rural,22.7,32.8,25.4
+2026-04-03,S010,Dak Lak,rural,21.9,28.7,25.7
+2026-04-04,S010,Dak Lak,rural,17.2,16.8,26.4
+2026-04-05,S010,Dak Lak,rural,15.5,16.9,24.1
+2026-04-06,S010,Dak Lak,rural,18.6,26.6,25.6
+2026-04-07,S010,Dak Lak,rural,19.7,26.4,24.7
+2026-04-08,S010,Dak Lak,rural,17.4,23.0,24.9
+2026-04-09,S010,Dak Lak,rural,16.6,21.6,24.7
+2026-04-10,S010,Dak Lak,rural,17.4,24.3,26.3
+2026-04-11,S010,Dak Lak,rural,12.2,13.5,22.7
+2026-04-12,S010,Dak Lak,rural,13.7,15.9,24.5
+2026-04-13,S010,Dak Lak,rural,19.7,24.8,24.1
+2026-04-14,S010,Dak Lak,rural,19.2,25.6,22.9
+2026-04-15,S010,Dak Lak,rural,23.1,30.8,24.1
+2026-04-16,S010,Dak Lak,rural,22.5,33.3,24.1
+2026-04-17,S010,Dak Lak,rural,22.6,31.3,23.7
+2026-04-18,S010,Dak Lak,rural,19.3,22.7,21.8
+2026-04-19,S010,Dak Lak,rural,18.1,18.1,23.1
+2026-04-20,S010,Dak Lak,rural,23.0,28.7,24.4
+2026-04-21,S010,Dak Lak,rural,24.2,29.5,23.2
+2026-04-01,S011,Lam Dong,tourism,16.9,36.1,21.7
+2026-04-02,S011,Lam Dong,tourism,16.0,34.0,22.8
+2026-04-03,S011,Lam Dong,tourism,16.6,29.2,22.0
+2026-04-04,S011,Lam Dong,tourism,10.8,21.5,22.9
+2026-04-05,S011,Lam Dong,tourism,8.7,15.7,23.5
+2026-04-06,S011,Lam Dong,tourism,12.8,29.4,21.2
+2026-04-07,S011,Lam Dong,tourism,15.1,27.7,22.7
+2026-04-08,S011,Lam Dong,tourism,14.6,33.4,24.1
+2026-04-09,S011,Lam Dong,tourism,16.2,33.5,22.8
+2026-04-10,S011,Lam Dong,tourism,16.6,30.9,22.9
+2026-04-11,S011,Lam Dong,tourism,10.3,26.1,22.3
+2026-04-12,S011,Lam Dong,tourism,13.5,28.0,20.5
+2026-04-13,S011,Lam Dong,tourism,18.2,37.6,21.5
+2026-04-14,S011,Lam Dong,tourism,20.6,36.8,20.5
+2026-04-15,S011,Lam Dong,tourism,20.8,38.2,21.5
+2026-04-16,S011,Lam Dong,tourism,20.9,41.9,20.0
+2026-04-17,S011,Lam Dong,tourism,19.3,40.3,19.7
+2026-04-18,S011,Lam Dong,tourism,14.7,29.2,20.5
+2026-04-19,S011,Lam Dong,tourism,14.2,25.7,18.4
+2026-04-20,S011,Lam Dong,tourism,18.2,35.8,20.1
+2026-04-21,S011,Lam Dong,tourism,15.9,33.1,20.2
+2026-04-01,S012,Ho Chi Minh City,roadside,39.6,92.7,44.2
+2026-04-02,S012,Ho Chi Minh City,roadside,41.6,92.5,45.0
+2026-04-03,S012,Ho Chi Minh City,roadside,43.5,92.1,45.0
+2026-04-04,S012,Ho Chi Minh City,roadside,38.9,87.0,46.9
+2026-04-05,S012,Ho Chi Minh City,roadside,37.0,86.2,47.1
+2026-04-06,S012,Ho Chi Minh City,roadside,42.1,97.8,46.1
+2026-04-07,S012,Ho Chi Minh City,roadside,44.4,95.2,46.5
+2026-04-08,S012,Ho Chi Minh City,roadside,43.3,99.2,46.7
+2026-04-09,S012,Ho Chi Minh City,roadside,42.4,94.3,48.1
+2026-04-10,S012,Ho Chi Minh City,roadside,41.1,96.0,47.9
+2026-04-11,S012,Ho Chi Minh City,roadside,35.0,83.5,46.9
+2026-04-12,S012,Ho Chi Minh City,roadside,35.2,79.3,44.7
+2026-04-13,S012,Ho Chi Minh City,roadside,38.4,90.3,45.8
+2026-04-14,S012,Ho Chi Minh City,roadside,39.4,89.5,45.4
+2026-04-15,S012,Ho Chi Minh City,roadside,38.3,87.9,45.2
+2026-04-16,S012,Ho Chi Minh City,roadside,36.8,90.1,45.0
+2026-04-17,S012,Ho Chi Minh City,roadside,36.1,89.4,43.9
+2026-04-18,S012,Ho Chi Minh City,roadside,31.9,82.5,43.6
+2026-04-19,S012,Ho Chi Minh City,roadside,33.0,79.6,43.5
+2026-04-20,S012,Ho Chi Minh City,roadside,38.8,94.5,44.4
+2026-04-21,S012,Ho Chi Minh City,roadside,40.6,93.6,43.2
+2026-04-01,S013,Ho Chi Minh City,residential,33.3,78.6,36.4
+2026-04-02,S013,Ho Chi Minh City,residential,32.3,75.8,37.6
+2026-04-03,S013,Ho Chi Minh City,residential,34.0,80.3,36.8
+2026-04-04,S013,Ho Chi Minh City,residential,28.2,74.1,36.7
+2026-04-05,S013,Ho Chi Minh City,residential,27.7,69.5,36.7
+2026-04-06,S013,Ho Chi Minh City,residential,31.9,79.5,36.9
+2026-04-07,S013,Ho Chi Minh City,residential,33.0,71.5,38.7
+2026-04-08,S013,Ho Chi Minh City,residential,28.1,74.3,38.0
+2026-04-09,S013,Ho Chi Minh City,residential,29.4,77.4,36.4
+2026-04-10,S013,Ho Chi Minh City,residential,29.9,71.6,37.7
+2026-04-11,S013,Ho Chi Minh City,residential,23.7,63.5,37.2
+2026-04-12,S013,Ho Chi Minh City,residential,23.0,63.1,36.1
+2026-04-13,S013,Ho Chi Minh City,residential,28.2,75.1,37.3
+2026-04-14,S013,Ho Chi Minh City,residential,27.9,75.9,37.3
+2026-04-15,S013,Ho Chi Minh City,residential,29.6,75.4,34.6
+2026-04-16,S013,Ho Chi Minh City,residential,30.0,77.2,36.6
+2026-04-17,S013,Ho Chi Minh City,residential,32.0,74.4,33.2
+2026-04-18,S013,Ho Chi Minh City,residential,27.6,70.3,35.3
+2026-04-19,S013,Ho Chi Minh City,residential,26.0,73.6,34.7
+2026-04-20,S013,Ho Chi Minh City,residential,35.2,81.2,35.7
+2026-04-21,S013,Ho Chi Minh City,residential,30.3,82.1,34.1
+2026-04-01,S014,Can Tho,urban,28.1,55.9,34.4
+2026-04-02,S014,Can Tho,urban,28.3,52.2,33.3
+2026-04-03,S014,Can Tho,urban,27.1,54.5,34.1
+2026-04-04,S014,Can Tho,urban,23.5,45.2,33.9
+2026-04-05,S014,Can Tho,urban,21.1,39.9,33.1
+2026-04-06,S014,Can Tho,urban,24.5,50.7,33.3
+2026-04-07,S014,Can Tho,urban,24.7,51.5,33.0
+2026-04-08,S014,Can Tho,urban,23.3,49.5,34.5
+2026-04-09,S014,Can Tho,urban,23.0,44.5,34.3
+2026-04-10,S014,Can Tho,urban,22.0,47.9,33.0
+2026-04-11,S014,Can Tho,urban,19.8,36.0,34.3
+2026-04-12,S014,Can Tho,urban,19.5,43.2,32.8
+2026-04-13,S014,Can Tho,urban,29.0,52.0,32.5
+2026-04-14,S014,Can Tho,urban,26.0,48.0,33.8
+2026-04-15,S014,Can Tho,urban,26.2,54.8,32.8
+2026-04-16,S014,Can Tho,urban,29.6,55.5,31.2
+2026-04-17,S014,Can Tho,urban,30.1,56.2,30.2
+2026-04-18,S014,Can Tho,urban,23.8,48.6,31.9
+2026-04-19,S014,Can Tho,urban,22.2,47.9,30.7
+2026-04-20,S014,Can Tho,urban,30.5,56.6,30.5
+2026-04-21,S014,Can Tho,urban,29.9,57.9,31.6
+2026-04-01,S015,An Giang,riverside,23.9,43.4,31.5
+2026-04-02,S015,An Giang,riverside,22.7,39.5,30.8
+2026-04-03,S015,An Giang,riverside,20.8,41.7,30.1
+2026-04-04,S015,An Giang,riverside,15.9,31.5,30.3
+2026-04-05,S015,An Giang,riverside,15.3,29.3,31.6
+2026-04-06,S015,An Giang,riverside,18.7,39.6,31.3
+2026-04-07,S015,An Giang,riverside,20.5,39.3,32.2
+2026-04-08,S015,An Giang,riverside,21.1,40.3,31.8
+2026-04-09,S015,An Giang,riverside,20.2,36.8,30.8
+2026-04-10,S015,An Giang,riverside,21.4,39.9,29.6
+2026-04-11,S015,An Giang,riverside,18.8,33.8,31.8
+2026-04-12,S015,An Giang,riverside,19.7,31.3,32.7
+2026-04-13,S015,An Giang,riverside,24.6,43.4,30.7
+2026-04-14,S015,An Giang,riverside,24.4,42.5,30.4
+2026-04-15,S015,An Giang,riverside,27.7,44.9,30.4
+2026-04-16,S015,An Giang,riverside,27.1,46.3,29.0
+2026-04-17,S015,An Giang,riverside,27.3,44.9,28.6
+2026-04-18,S015,An Giang,riverside,19.5,36.9,29.2
+2026-04-19,S015,An Giang,riverside,19.1,35.9,29.5
+2026-04-20,S015,An Giang,riverside,23.7,39.6,28.6
+2026-04-21,S015,An Giang,riverside,22.9,38.7,30.6

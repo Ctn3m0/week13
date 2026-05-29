@@ -1,0 +1,13 @@
+province_id,province,region,lon,lat,pm25,green_space_m2_per_capita,population_density,transport_access_score,tourism_index,urbanization_rate
+HN,Ha Noi,Northern Vietnam,105.85,21.03,31.2,4.8,2398,86,78,49.2
+QN,Quang Ninh,Northern Vietnam,107.15,21.12,24.1,7.6,209,64,88,68.0
+HP,Hai Phong,Northern Vietnam,106.68,20.86,27.4,5.9,1370,79,62,47.8
+NA,Nghe An,North Central Coast,104.93,19.23,20.6,9.4,196,45,55,17.9
+DN,Da Nang,Central Coast,108.22,16.05,18.9,8.1,910,82,84,87.1
+BD,Binh Dinh,Central Coast,109.22,13.78,17.2,8.7,290,54,61,35.6
+KH,Khanh Hoa,Central Coast,109.19,12.25,16.8,7.9,245,57,90,45.1
+DL,Dak Lak,Central Highlands,108.04,12.67,19.7,10.8,145,39,42,24.8
+LD,Lam Dong,Central Highlands,108.44,11.94,15.5,13.2,132,43,73,39.4
+HCM,Ho Chi Minh City,Southern Vietnam,106.7,10.78,29.8,3.6,4560,92,87,80.5
+CT,Can Tho,Mekong Delta,105.78,10.04,22.2,5.4,885,61,66,70.7
+AG,An Giang,Mekong Delta,105.16,10.52,21.4,6.3,540,48,64,31.3
